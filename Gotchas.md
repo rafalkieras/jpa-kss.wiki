@@ -14,7 +14,7 @@
 
 ##Refreshing entity state
 
-The refresh operation of the EntityManager interface can be used to make a managed entity up to date with the database.
+The refresh operation of the EntityManager interface is the only way to make a managed entity up to date with the database.
 
 ##Transaction rollback
 

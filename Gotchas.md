@@ -12,6 +12,10 @@
 
 ##Batch processing
 
+##Refreshing entity state
+
+The refresh operation of the EntityManager interface can be used to make a managed entity up to date with the database.
+
 ##Transaction rollback
 
 Transaction rollback causes all pre-existing managed instances and removed instances to become detached.

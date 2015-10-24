@@ -7,7 +7,7 @@ There are three versions of JPA released:
 * JPA 2.0 - 10 December 2009
 * JPA 2.1 - 22 April 2013
 
-Since the JPA is just a standard, it needs an implementation, the generally known ones are as follows:
+Since the JPA is just a standard, it needs an implementation, the generally known are as follows:
 
 * [Hibernate](http://hibernate.org/orm/)
 * [EclipseLink](http://www.eclipse.org/eclipselink/)

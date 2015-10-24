@@ -12,3 +12,4 @@ Since the JPA is just a standard, it needs an implementation, the generally know
 * [Hibernate](http://hibernate.org/orm/)
 * [EclipseLink](http://www.eclipse.org/eclipselink/)
 * [OpenJPA](http://openjpa.apache.org)
+* [DataNucleus](http://www.datanucleus.org)

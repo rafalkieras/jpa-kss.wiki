@@ -24,4 +24,6 @@ In order to enable second level cache, you need to specify the cache mode in per
 
 To control whether an entity should be cached or not the [@Cacheable](https://docs.oracle.com/javaee/6/api/javax/persistence/Cacheable.html) annotations is used. If applied on a class it also takes effect on subclasses. It may be overriden on the subclass level by placing the annotation on the subclass itself.
 
+The [Cache](https://docs.oracle.com/javaee/6/api/javax/persistence/Cache.html) interface can be used to interact with the second-level cache. It can be obtained from [EntityManagerFactory#getCache](https://docs.oracle.com/javaee/6/api/javax/persistence/EntityManagerFactory.html#getCache()) method. To get EntityManagerFactory from EntityManager use [EntityManager#getEntityManagerFactory](https://docs.oracle.com/javaee/6/api/javax/persistence/EntityManager.html#getEntityManagerFactory()).
+
 ##Query cache 

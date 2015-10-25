@@ -22,6 +22,6 @@ In order to enable second level cache, you need to specify the cache mode in per
 * **DISABLE_SELECTIVE** - Enable caching for all entities except those that have been explicitly set with the @Cacheable(false) annotation.
 * **UNSPECIFIED** - The caching behavior for the persistence unit is undefined. The persistence provider’s default caching behavior will be used.
 
-
+To control whether an entity should be cached or not the [@Cacheable](https://docs.oracle.com/javaee/6/api/javax/persistence/Cacheable.html) annotations is used. If applied on a class it also takes effect on subclasses. It may be overriden on the subclass level by placing the annotation on the subclass itself.
 
 ##Query cache 

@@ -10,4 +10,18 @@ To remove the entity from the first level cache you can use [EntityManager#detac
 
 ##Second level cache
 
+The second level cache is shared across all EntityManager instances for the given persistence unit. It is application wide cache. It is **disabled** by default, it can be enabled in the persistence.xml configuration file. 
+
+*Persistence providers are not required to support a second-level cache. Portable applications should not rely on support by persistence providers for a second-level cache.*
+
+In order to enable second level cache, you need to specify the cache mode in persistence.xml via **shared-cache-mode** element. It can have following values:
+
+* **ALL** - All entity data is stored in the second-level cache for this persistence unit.
+* **NONE** - No data is cached in the persistence unit. The persistence provider must not cache any data.
+* **ENABLE_SELECTIVE** - Enable caching for entities that have been explicitly set with the @Cacheable annotation.
+* **DISABLE_SELECTIVE** - Enable caching for all entities except those that have been explicitly set with the @Cacheable(false) annotation.
+* **UNSPECIFIED** - The caching behavior for the persistence unit is undefined. The persistence provider’s default caching behavior will be used.
+
+
+
 ##Query cache 

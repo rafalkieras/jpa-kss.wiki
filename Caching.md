@@ -32,4 +32,5 @@ JPA specification does not say anything about query cache. If you want to use qu
 
 Anyway it does not mean that queries does not interact with second level cache. To populate the second-level cache with query result use query hints:
 
-`entityManager.createQuery("from Employee").setHint("javax.persistence.cache.storeMode", CacheStoreMode.REFRESH)`
+ `entityManager.createQuery("from Employee")`
+`                  .setHint("javax.persistence.cache.storeMode", CacheStoreMode.REFRESH)`

@@ -14,6 +14,12 @@ Two types of usage:
 
 ## Schema generation
 
+* javax.persistence.schema-generation.database.action - [none, create, drop-and-create, drop]
+* javax.persistence.schema-generation.scripts.action - [none, create, drop-and-create, drop]
+* javax.persistence.schema-generation.scripts.create-target
+* javax.persistence.schema-generation.scripts.drop-target
+* javax.persistence.sql-load-script-source
+
 ## CDI support for entity listener
 
 An entity listener class that makes use

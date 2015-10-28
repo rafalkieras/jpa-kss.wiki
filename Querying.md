@@ -21,3 +21,10 @@ Defined as a named queries using either annotations or xml.
     </named-query>
 
 ##Criteria query
+
+    CriteriaBuilder cb = em.getCriteriaBuilder();
+    CriteriaQuery<Employee> q = cb.createQuery(Employee.class);
+    Root<Country> e = q.from(Employee.class);
+    q.select(e);
+    TypedQuery<Employee> typedQuery = em.createQuery(q);
+    List<Employee> list = typedQuery.getResultList();

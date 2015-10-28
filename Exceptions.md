@@ -17,3 +17,5 @@
                         javax.persistence.TransactionRequiredException
 
 All instances of PersistenceException except for instances of **NoResultException**, **NonUniqueResultException**, **LockTimeoutException**, and **QueryTimeoutException** will cause the current transaction, if one is active, to be marked for rollback.
+
+When working with JPA there is no need to catch vendor exceptions.

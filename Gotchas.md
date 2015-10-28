@@ -20,6 +20,11 @@ The persistence context is not synchronized with the result of the bulk update/d
 
 The merge operation signature: `<T> T merge(T entity)`
 
+The entity passed into this method is still not associated with the persistence context (it is not tracked for changes). The merge operation returns the managed instance that the state was merged to.
+
+The version field (if defined) is used to ensure integrity when performing the merge operation.
+
+
 ##EntityTransaction
 
 It is not possible to control JTA transactions via EntityTransaction interface (unlike Hibernate's Transaction interface). [EntityManager#getTransaction](https://docs.oracle.com/javaee/6/api/javax/persistence/EntityManager.html#getTransaction())

@@ -16,6 +16,11 @@ Two types of usage:
 
 ## CDI support for entity listener
 
+An entity listener class that makes use
+of CDI injection may also define lifecycle callback methods annotated with the PostConstruct and
+PreDestroy annotations. These methods will be invoked after injection has taken place and before
+the entity listener instance is destroyed respectively.
+
 ## Programmatic named queries
 
 It is possible to define named queries at runtime via [EntityManagerFactory#addNamedQuery](https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManagerFactory.html#addNamedQuery-java.lang.String-javax.persistence.Query-) method.

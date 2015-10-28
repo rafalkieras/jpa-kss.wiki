@@ -2,7 +2,7 @@
 
 ## Stored procedures
 
-New interface for controlling stored procedure execution added: [StoredProcedureQuery](https://docs.jboss.org/hibernate/jpa/2.1/api/javax/persistence/StoredProcedureQuery.html)
+New interface for controlling stored procedure execution added: [StoredProcedureQuery](https://docs.oracle.com/javaee/7/api/javax/persistence/StoredProcedureQuery.html)
 
 ## Attribute converters
 

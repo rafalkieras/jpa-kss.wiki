@@ -4,7 +4,15 @@
 
 Getters with side effects will result in update queries.
 
-##Bulk updates
+##Bulk operations
+
+A bulk operation applies to entities of the specified class and its subclasses. It does not cascade to related entities.
+
+`delete from Account`
+
+Bulk updates bypass the optimistic locking check. Version needs to be checked/updated manually.
+
+The persistence context is not synchronized with the result of the bulk update/delete. It may cause iconsistences between currently managed entities in the active persistence context and the database.
  
 ##N+1 Problem
 

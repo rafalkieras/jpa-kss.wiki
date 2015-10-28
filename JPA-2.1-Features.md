@@ -6,7 +6,7 @@ New interface for controlling stored procedure execution added: [StoredProcedure
 
 ## Attribute converters
 
-[AttributeConverter](https://docs.jboss.org/hibernate/jpa/2.1/api/javax/persistence/AttributeConverter.html) interface provides a functionality to transform an attribute between database representation and Java representation.
+[AttributeConverter](https://docs.oracle.com/javaee/7/api/javax/persistence/AttributeConverter.html) interface provides a functionality to transform an attribute between database representation and Java representation.
 
 Two types of usage:
 * autoapply
@@ -17,3 +17,5 @@ Two types of usage:
 ## CDI support for entity listener
 
 ## Programmatic named queries
+
+It is possible to define named queries at runtime via [EntityManagerFactory#addNamedQuery](https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManagerFactory.html#addNamedQuery-java.lang.String-javax.persistence.Query-) method.

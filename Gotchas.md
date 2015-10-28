@@ -2,7 +2,11 @@
 
 ##Property access type
 
+Getters with side effects will result in update queries.
+
 ##Bulk updates
+
+
  
 ##N+1 Problem
 
@@ -10,7 +14,11 @@
 
 ##EntityTransaction
 
+It is not possible to control JTA transactions via EntityTransaction interface (unlike Hibernate's Transaction interface). [EntityManager#getTransaction](https://docs.oracle.com/javaee/6/api/javax/persistence/EntityManager.html#getTransaction())
+
 ##Batch processing
+
+
 
 ##Refreshing entity state
 

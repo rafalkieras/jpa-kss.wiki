@@ -16,6 +16,8 @@ The persistence context is not synchronized with the result of the bulk update/d
  
 ##N+1 Problem
 
+Common performance antipattern, it occurs with lazy loaded collections.
+
 ##Merging 
 
 The merge operation signature: `<T> T merge(T entity)`

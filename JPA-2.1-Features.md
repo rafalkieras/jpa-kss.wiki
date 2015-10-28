@@ -6,11 +6,11 @@ New interface for controlling stored procedure execution added: [StoredProcedure
 
 ## Attribute converters
 
-https://docs.jboss.org/hibernate/jpa/2.1/api/javax/persistence/AttributeConverter.html
+[AttributeConverter](https://docs.jboss.org/hibernate/jpa/2.1/api/javax/persistence/AttributeConverter.html) interface provides a functionality to transform an attribute between database representation and Java representation.
 
 Two types of usage:
 * autoapply
-* explicite on the field/property of an entity with @Converter annotation
+* explicitly on the field/property of an entity with @Convert annotation
 
 ## Schema generation
 

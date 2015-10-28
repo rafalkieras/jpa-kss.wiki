@@ -5,8 +5,6 @@
 Getters with side effects will result in update queries.
 
 ##Bulk updates
-
-
  
 ##N+1 Problem
 
@@ -18,7 +16,7 @@ It is not possible to control JTA transactions via EntityTransaction interface (
 
 ##Batch processing
 
-
+JPA needs to be carefully used for batch processing. You may encounter memory issues (OOM exceptions) when processing a lot of objects in one session. This is because all objects will be cached and tracked by the EntityManager and its persistence context. [Batch processing in Hibernate](https://docs.jboss.org/hibernate/orm/4.0/devguide/en-US/html/ch04.html)
 
 ##Refreshing entity state
 

@@ -1,6 +1,6 @@
-1. Mapping
-2. [Caching](https://github.com/rafalkieras/jpa-kss/wiki/Caching)
-3. [Querying](https://github.com/rafalkieras/jpa-kss/wiki/Querying)
+1. [Mapping](https://github.com/rafalkieras/jpa-kss/wiki/Entity-mapping)
+2. [Querying](https://github.com/rafalkieras/jpa-kss/wiki/Querying)
+3. [Caching](https://github.com/rafalkieras/jpa-kss/wiki/Caching)
 4. [Entity listeners](https://github.com/rafalkieras/jpa-kss/wiki/Entity-listeners)
 5. [Exceptions](https://github.com/rafalkieras/jpa-kss/wiki/Exceptions)
 6. [Inheritance] (https://github.com/rafalkieras/jpa-kss/wiki/Inheritance)

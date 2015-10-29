@@ -41,3 +41,9 @@ This hints can be set on EntityManager level:
 Or on the query itself:
 
 `query.setHint("javax.persistence.query.timeout", 5000)`
+
+Or for the whole persistence unit in persistence.xml:
+
+    <properties>
+        <property name="javax.persistence.query.timeout" value="1000"/>
+    </properties>

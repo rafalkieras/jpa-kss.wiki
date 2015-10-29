@@ -26,11 +26,16 @@ To control whether an entity should be cached or not the [@Cacheable](https://do
 
 The [Cache](https://docs.oracle.com/javaee/6/api/javax/persistence/Cache.html) interface can be used to interact with the second-level cache. It can be obtained from [EntityManagerFactory#getCache](https://docs.oracle.com/javaee/6/api/javax/persistence/EntityManagerFactory.html#getCache()) method. To get EntityManagerFactory from EntityManager use [EntityManager#getEntityManagerFactory](https://docs.oracle.com/javaee/6/api/javax/persistence/EntityManager.html#getEntityManagerFactory()).
 
+It is possible to control interaction with cache via the following properties:
+
+* **javax.persistence.cache.storeMode** - accepts values of CacheStoreMode enum.
+* **javax.persistence.cache.retrieveMode** - accepts values of CacheRetrieveMode enum. 
+
 ##Query cache 
 
 JPA specification does not say anything about query cache. If you want to use query cache you need to use provider specific properties.
 
 Anyway it does not mean that queries does not interact with second level cache. To populate the second-level cache with query result use query hints:
 
- `entityManager.createQuery("from Employee")`
-`                  .setHint("javax.persistence.cache.storeMode", CacheStoreMode.REFRESH)`
+    entityManager.createQuery("from Employee")
+        .setHint("javax.persistence.cache.storeMode", CacheStoreMode.REFRESH)

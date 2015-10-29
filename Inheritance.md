@@ -8,6 +8,8 @@
 
 **InheritanceType.SINGLE_TABLE** - there is only one table and it contains all the fields of the all classes in the hierarchy. This is the default strategy.
 
+This table has a discriminator column containing a value that identifies the subclass to which the instance represented by the row belongs.
+
 ![Single table](https://github.com/rafalkieras/jpa-kss/blob/master/images/single.png)
 
 ##Joined
@@ -18,6 +20,6 @@
 
 ##Table per class
 
-**InheritanceType.TABLE_PER_CLASS** - there is a table for each concrete class (non-abstract) class and each table contains all the fields (for the superclasses as well). 
+**InheritanceType.TABLE_PER_CLASS** - there is a table for each concrete class (non-abstract) class and each table contains all the fields (for the superclasses as well). Support for this strategy is optional and may not be supported by all Java Persistence API providers. 
 
 ![Table per class](https://github.com/rafalkieras/jpa-kss/blob/master/images/perclass.png)

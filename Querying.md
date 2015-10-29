@@ -28,3 +28,8 @@ Defined as a named queries using either annotations or xml.
     q.select(e);
     TypedQuery<Employee> typedQuery = em.createQuery(q);
     List<Employee> list = typedQuery.getResultList();
+
+## Query hints
+
+* javax.persistence.query.timeout - sets maximum query execution time in milliseconds. A QueryTimeoutException is thrown if timeout is exceeded.
+* javax.persistence.lock.timeout - sets maximum waiting time for pessimistic locks, when pessimistic locking of query results is enabled.

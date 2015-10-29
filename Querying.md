@@ -33,3 +33,9 @@ Defined as a named queries using either annotations or xml.
 
 * `javax.persistence.query.timeout` - sets maximum query execution time in milliseconds. A QueryTimeoutException is thrown if timeout is exceeded.
 * `javax.persistence.lock.timeout` - sets maximum waiting time for pessimistic locks, when pessimistic locking of query results is enabled.
+
+This hints can be set on EntityManager level:
+`em.setProperty("javax.persistence.query.timeout", 3000)`
+
+Or on the query itself:
+`query.setHint("javax.persistence.query.timeout", 5000)`

@@ -35,6 +35,7 @@ Defined as a named queries using either annotations or xml.
 * `javax.persistence.lock.timeout` - sets maximum waiting time for pessimistic locks, when pessimistic locking of query results is enabled.
 
 This hints can be set on EntityManager level:
+
 `em.setProperty("javax.persistence.query.timeout", 3000)`
 
 Or on the query itself:

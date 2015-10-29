@@ -28,8 +28,8 @@ The [Cache](https://docs.oracle.com/javaee/6/api/javax/persistence/Cache.html) i
 
 It is possible to control interaction with cache via the following properties:
 
-* **javax.persistence.cache.storeMode** - accepts values of CacheStoreMode enum.
-* **javax.persistence.cache.retrieveMode** - accepts values of CacheRetrieveMode enum. 
+* **javax.persistence.cache.storeMode** - accepts values of [CacheStoreMode](http://docs.oracle.com/javaee/6/api/javax/persistence/CacheStoreMode.html) enum.
+* **javax.persistence.cache.retrieveMode** - accepts values of [CacheRetrieveMode](http://docs.oracle.com/javaee/6/api/javax/persistence/CacheRetrieveMode.html) enum. 
 
 ##Query cache 
 

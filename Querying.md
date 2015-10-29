@@ -38,4 +38,5 @@ This hints can be set on EntityManager level:
 `em.setProperty("javax.persistence.query.timeout", 3000)`
 
 Or on the query itself:
+
 `query.setHint("javax.persistence.query.timeout", 5000)`

@@ -20,6 +20,6 @@ This table has a discriminator column containing a value that identifies the sub
 
 ##Table per class
 
-**InheritanceType.TABLE_PER_CLASS** - there is a table for each concrete class (non-abstract) class and each table contains all the fields (for the superclasses as well). Support for this strategy is optional and may not be supported by all Java Persistence API providers. 
+**InheritanceType.TABLE_PER_CLASS** - there is a table for each concrete class (non-abstract) class and each table contains all the fields (for the superclasses as well). _Support for this strategy is optional and may not be supported by all Java Persistence API providers. _
 
 ![Table per class](https://github.com/rafalkieras/jpa-kss/blob/master/images/perclass.png)
